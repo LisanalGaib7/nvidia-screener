@@ -1,62 +1,6 @@
 {
  "sent": [
   {
-   "title": "cramer's mad dash: palantir",
-   "key": [
-    "dash",
-    "mad"
-   ],
-   "ts": "2026-10-09T05:58:26.073276+00:00"
-  },
-  {
-   "title": "ice scraps visa vetting system recompete in favor of palantir foundry",
-   "key": [
-    "foundry",
-    "ice"
-   ],
-   "ts": "2026-10-10T05:40:48.801425+00:00"
-  },
-  {
-   "title": "lord tom watson says palantir critics are ‘mob rule’",
-   "key": [
-    "lord",
-    "tom",
-    "watson"
-   ],
-   "ts": "2026-10-10T05:40:48.801425+00:00"
-  },
-  {
-   "title": "palantir ties sovereign ai to modular data centers as wall street split widens",
-   "key": [
-    "widens"
-   ],
-   "ts": "2026-10-10T05:40:48.801425+00:00"
-  },
-  {
-   "title": "crowdstrike vs palantir ai saas showdown",
-   "key": [
-    "crowdstrike",
-    "saas"
-   ],
-   "ts": "2026-10-10T05:40:48.801425+00:00"
-  },
-  {
-   "title": "wall street is warming up to palantir",
-   "key": [
-    "warming"
-   ],
-   "ts": "2026-10-10T05:40:48.801425+00:00"
-  },
-  {
-   "title": "palantir's growth story gets a goldman boost: etfs to consider",
-   "key": [
-    "consider",
-    "etfs",
-    "goldman"
-   ],
-   "ts": "2026-10-10T05:40:48.801425+00:00"
-  },
-  {
    "title": "palantir: after nearly doubling june price low, another correction phase looks reasonable",
    "key": [
     "correction",
@@ -3272,6 +3216,69 @@
     "nhs"
    ],
    "ts": "2026-12-01T15:53:26.745826+00:00"
+  },
+  {
+   "title": "palantir awarded $271m task in support of us army capability program executive enterprise software and services (cpe es2)",
+   "key": [
+    "army",
+    "capability",
+    "cpe",
+    "es2"
+   ],
+   "ts": "2026-12-02T21:23:54.401841+00:00"
+  },
+  {
+   "title": "palantir cto questioned over father's medical school claim",
+   "key": [
+    "questioned"
+   ],
+   "ts": "2026-12-02T21:23:54.401841+00:00"
+  },
+  {
+   "title": "in response to mutaal and cone: yes, palantir is dangerous. that doesn’t mean banning it is a good idea",
+   "key": [
+    "cone",
+    "mutaal",
+    "yes"
+   ],
+   "ts": "2026-12-02T21:23:54.401841+00:00"
+  },
+  {
+   "title": "palantir chief’s tax residency in liechtenstein draws scrutiny - ft",
+   "key": [
+    "liechtenstein"
+   ],
+   "ts": "2026-12-02T21:23:54.401841+00:00"
+  },
+  {
+   "title": "nurses to protest hca's palantir contracts in tampa",
+   "key": [
+    "hca",
+    "tampa"
+   ],
+   "ts": "2026-12-02T21:23:54.401841+00:00"
+  },
+  {
+   "title": "palantir ceo calls europe’s tech decision-makers “half-idiots,” claims the continent has no viable alternative to its ai technology",
+   "key": [
+    "alternative",
+    "continent",
+    "decision-makers",
+    "europe",
+    "half-idiots",
+    "viable"
+   ],
+   "ts": "2026-12-02T21:23:54.401841+00:00"
+  },
+  {
+   "title": "germany signs agreement with ukraine on the use of delta, the combat management system that rivals palantir's maven",
+   "key": [
+    "delta",
+    "germany",
+    "maven",
+    "ukraine"
+   ],
+   "ts": "2026-12-02T21:23:54.401841+00:00"
   }
  ],
  "last_run": "2026-12-01T15:53:26.745826+00:00"
