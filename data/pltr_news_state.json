@@ -1,48 +1,6 @@
 {
  "sent": [
   {
-   "title": "palantir ceo: in the ai era, only two groups of people will succeed",
-   "key": [
-    "palantirceointhe"
-   ],
-   "ts": "2026-10-13T06:40:55.502460+00:00"
-  },
-  {
-   "title": "palantir ceo says tradespeople and neurodivergent thinkers could thrive in the ai era",
-   "key": [
-    "neurodivergent",
-    "thinkers",
-    "thrive",
-    "tradespeople"
-   ],
-   "ts": "2026-10-13T06:40:55.502460+00:00"
-  },
-  {
-   "title": "palantir's november 2 reckoning: a 93% growth story priced for perfection",
-   "key": [
-    "november",
-    "perfection",
-    "reckoning"
-   ],
-   "ts": "2026-10-13T06:40:55.502460+00:00"
-  },
-  {
-   "title": "polymarket taps palantir to police sports prediction markets",
-   "key": [
-    "polymarket",
-    "sports"
-   ],
-   "ts": "2026-10-14T04:44:02.151527+00:00"
-  },
-  {
-   "title": "fca weighs next step for contracts as palantir deal ends",
-   "key": [
-    "fca",
-    "step"
-   ],
-   "ts": "2026-10-14T04:44:02.151527+00:00"
-  },
-  {
    "title": "ice used palantir tech to track protesters and rights observers",
    "key": [
     "ice",
@@ -3253,7 +3211,46 @@
     "ukraine"
    ],
    "ts": "2026-12-05T07:29:45.193606+00:00"
+  },
+  {
+   "title": "brooklyn arts venue apologizes after backlash over palantir party",
+   "key": [
+    "brooklyn"
+   ],
+   "ts": "2026-12-06T07:16:39.183627+00:00"
+  },
+  {
+   "title": "alleged russian agent was stalking palantir employees, sources say",
+   "key": [
+    "russian"
+   ],
+   "ts": "2026-12-06T07:16:39.183627+00:00"
+  },
+  {
+   "title": "ministry of defense happy with purchase of ai from palantir",
+   "key": [
+    "ministry"
+   ],
+   "ts": "2026-12-06T07:16:39.183627+00:00"
+  },
+  {
+   "title": "$1,000 in palantir when chatgpt launched is now $23,723",
+   "key": [
+    "chatgpt"
+   ],
+   "ts": "2026-12-06T07:16:39.183627+00:00"
+  },
+  {
+   "title": "pltr to nzd: palantir technologies (backpack securities) price in new zealand dollar",
+   "key": [
+    "backpack",
+    "dollar",
+    "nzd",
+    "securities",
+    "zealand"
+   ],
+   "ts": "2026-12-06T07:16:39.183627+00:00"
   }
  ],
- "last_run": "2026-12-05T07:29:45.193606+00:00"
+ "last_run": "2026-12-06T07:16:39.183627+00:00"
 }
