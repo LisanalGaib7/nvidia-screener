@@ -1,84 +1,6 @@
 {
  "sent": [
   {
-   "title": "knox and palantir partner to further accelerate delivery of software through largest federal cloud",
-   "key": [
-    "knox"
-   ],
-   "ts": "2026-10-20T04:39:08.655180+00:00"
-  },
-  {
-   "title": "seattle protesters call on wa to ditch pension investments in palantir",
-   "key": [
-    "seattle"
-   ],
-   "ts": "2026-10-20T04:39:08.655180+00:00"
-  },
-  {
-   "title": "mark cuban, palantir co-founder joe lonsdale headline venture dallas 2026 at old parkland",
-   "key": [
-    "cuban",
-    "dallas",
-    "headline",
-    "joe",
-    "lonsdale",
-    "parkland"
-   ],
-   "ts": "2026-10-20T04:39:08.655180+00:00"
-  },
-  {
-   "title": "palantir cavalry rides to save ken calvert",
-   "key": [
-    "calvert",
-    "ken"
-   ],
-   "ts": "2026-10-20T04:39:08.655180+00:00"
-  },
-  {
-   "title": "palantir rallies after last week’s beating — here’s where sellers could reload",
-   "key": [
-    "palantirralliesafterlast"
-   ],
-   "ts": "2026-10-20T04:39:08.655180+00:00"
-  },
-  {
-   "title": "swiss army rejected us tech firm palantir on five occasions",
-   "key": [
-    "swiss"
-   ],
-   "ts": "2026-10-20T04:39:08.655180+00:00"
-  },
-  {
-   "title": "knox & palantir partner on fedramp, il5 software deployment",
-   "key": [
-    "fedramp",
-    "il5",
-    "knox"
-   ],
-   "ts": "2026-10-21T04:32:40.779123+00:00"
-  },
-  {
-   "title": "email your mp about palantir's nhs contract",
-   "key": [
-    "email",
-    "nhs"
-   ],
-   "ts": "2026-10-21T04:32:40.779123+00:00"
-  },
-  {
-   "title": "“palantir feeds bodies into american concentration camps.” yourfavoriteguy0 guy christensen",
-   "key": [
-    "american",
-    "bodies",
-    "camps",
-    "christensen",
-    "concentration",
-    "feeds",
-    "guy"
-   ],
-   "ts": "2026-10-21T04:32:40.779123+00:00"
-  },
-  {
    "title": "cathie wood's ark buys $8.1 million of coreweave, trims palantir and shopify",
    "key": [
     "ark",
@@ -3268,7 +3190,84 @@
     "whistleblower"
    ],
    "ts": "2026-12-11T14:53:50.033882+00:00"
+  },
+  {
+   "title": "palantir's nhs data platform contract now expected to cost £570m, three and a half times the business case",
+   "key": [
+    "half",
+    "nhs"
+   ],
+   "ts": "2026-12-12T14:40:33.724703+00:00"
+  },
+  {
+   "title": "the gulf’s answer to palantir is bringing ai surveillance to europe with 60,000 cameras already linked in kazakhstan",
+   "key": [
+    "answer",
+    "cameras",
+    "europe",
+    "gulf",
+    "kazakhstan"
+   ],
+   "ts": "2026-12-12T14:40:33.724703+00:00"
+  },
+  {
+   "title": "palantir ceo says ai investment hinges on practical use and trust over capital",
+   "key": [
+    "palantirceosaysai"
+   ],
+   "ts": "2026-12-12T14:40:33.724703+00:00"
+  },
+  {
+   "title": "palantir ceo sounds ai alarm, calls model monopoly 'disastrous' for america",
+   "key": [
+    "alarm",
+    "america",
+    "monopoly",
+    "sounds"
+   ],
+   "ts": "2026-12-12T14:40:33.724703+00:00"
+  },
+  {
+   "title": "palantir party roils red hook",
+   "key": [
+    "hook",
+    "roils"
+   ],
+   "ts": "2026-12-12T14:40:33.724703+00:00"
+  },
+  {
+   "title": "u.s. taps anduril, palantir and spacex to develop single-operator autonomous warfare technology",
+   "key": [
+    "anduril",
+    "develop",
+    "single-operator",
+    "spacex",
+    "warfare"
+   ],
+   "ts": "2026-12-12T14:40:33.724703+00:00"
+  },
+  {
+   "title": "palantir alumni founded 296 firms; xai is 59.5% of $72.1b",
+   "key": [
+    "alumni"
+   ],
+   "ts": "2026-12-12T14:40:33.724703+00:00"
+  },
+  {
+   "title": "palantir, quicknode team up to help bring institutional controls to blockchain operations",
+   "key": [
+    "quicknode"
+   ],
+   "ts": "2026-12-12T14:40:33.724703+00:00"
+  },
+  {
+   "title": "361 open new-grad and intern roles in ai; palantir has 77",
+   "key": [
+    "intern",
+    "new-grad"
+   ],
+   "ts": "2026-12-12T14:40:33.724703+00:00"
   }
  ],
- "last_run": "2026-12-11T14:53:50.033882+00:00"
+ "last_run": "2026-12-12T14:40:33.724703+00:00"
 }
