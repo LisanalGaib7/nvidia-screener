@@ -1,39 +1,6 @@
 {
  "sent": [
   {
-   "title": "cathie wood's ark buys $8.1 million of coreweave, trims palantir and shopify",
-   "key": [
-    "ark",
-    "cathie",
-    "coreweave",
-    "shopify",
-    "trims",
-    "wood"
-   ],
-   "ts": "2026-10-21T04:32:40.779123+00:00"
-  },
-  {
-   "title": "palantir alumni's payments startup mural raises $15m to bank the bot economy",
-   "key": [
-    "mural"
-   ],
-   "ts": "2026-10-21T04:32:40.779123+00:00"
-  },
-  {
-   "title": "palantir faces a new institutional ownership risk",
-   "key": [
-    "palantirfacesanew"
-   ],
-   "ts": "2026-10-21T04:32:40.779123+00:00"
-  },
-  {
-   "title": "calls to cut links with palantir, as benefits shrink and costs rise",
-   "key": [
-    "callstocutlinks"
-   ],
-   "ts": "2026-10-21T04:32:40.779123+00:00"
-  },
-  {
    "title": "hsbc reviews palantir holding in $9bn islamic fund",
    "key": [
     "hsbc",
@@ -3267,7 +3234,44 @@
     "new-grad"
    ],
    "ts": "2026-12-12T14:40:33.724703+00:00"
+  },
+  {
+   "title": "anthropic has 4.5 staff per alumnus; palantir has 0.69",
+   "key": [
+    "alumnus",
+    "anthropic"
+   ],
+   "ts": "2026-12-13T13:12:16.080958+00:00"
+  },
+  {
+   "title": "fidelity cut coreweave 65% and arm 46%, doubled palantir",
+   "key": [
+    "arm",
+    "coreweave",
+    "doubled",
+    "fidelity"
+   ],
+   "ts": "2026-12-13T13:12:16.080958+00:00"
+  },
+  {
+   "title": "pioneer works apologizes for palantir party, pledges $85,000 donation and rental pause: 6 outlets compared",
+   "key": [
+    "apologizes",
+    "donation",
+    "pause",
+    "pioneer",
+    "rental"
+   ],
+   "ts": "2026-12-13T13:12:16.080958+00:00"
+  },
+  {
+   "title": "anduril and palantir enter global top 100 arms makers for first time in 2025",
+   "key": [
+    "anduril",
+    "arms"
+   ],
+   "ts": "2026-12-13T13:12:16.080958+00:00"
   }
  ],
- "last_run": "2026-12-12T14:40:33.724703+00:00"
+ "last_run": "2026-12-13T13:12:16.080958+00:00"
 }
