@@ -1,60 +1,6 @@
 {
  "sent": [
   {
-   "title": "hsbc reviews palantir holding in $9bn islamic fund",
-   "key": [
-    "hsbc",
-    "islamic"
-   ],
-   "ts": "2026-10-21T04:32:40.779123+00:00"
-  },
-  {
-   "title": "palantir's two-speed reality: commercial rocket fuel meets a thickening political fog",
-   "key": [
-    "fog",
-    "political",
-    "rocket",
-    "thickening",
-    "two-speed"
-   ],
-   "ts": "2026-10-21T04:32:40.779123+00:00"
-  },
-  {
-   "title": "posco future m adopts palantir ai platform, targets 60% better customer response and 30% productivity gain",
-   "key": [
-    "adopts",
-    "posco",
-    "productivity"
-   ],
-   "ts": "2026-10-22T04:31:29.466442+00:00"
-  },
-  {
-   "title": "palantir announces ai deployments with defense, healthcare clients by investing.com",
-   "key": [
-    "investing.com"
-   ],
-   "ts": "2026-10-22T04:31:29.466442+00:00"
-  },
-  {
-   "title": "palantir expands ai deployments across defense, health, and construction",
-   "key": [
-    "palantirexpandsaideployments"
-   ],
-   "ts": "2026-10-22T04:31:29.466442+00:00"
-  },
-  {
-   "title": "palantir accelerates delivery of sovereign ai to new wave of customers",
-   "key": [
-    "palantiracceleratesdeliveryof"
-   ],
-   "ts": "2026-10-22T04:31:29.466442+00:00"
-  },
-  {
-   "title": "palantir technologies accelerates delivery of sovereign ai to new wave of customers",
-   "key": [],
-   "ts": "2026-10-22T04:31:29.466442+00:00"
-  },
-  {
    "title": "\"it's my palantir surveillance state\": ludwig reveals website that displays whether streamer university 2026 alumni succeeded or failed",
    "key": [
     "ludwig",
@@ -3271,7 +3217,65 @@
     "arms"
    ],
    "ts": "2026-12-13T13:12:16.080958+00:00"
+  },
+  {
+   "title": "palantir is the only network that turns deployment engineers into founders: 128 of 371 companies",
+   "key": [
+    "founders",
+    "only"
+   ],
+   "ts": "2026-12-14T13:52:43.706240+00:00"
+  },
+  {
+   "title": "lithuanian premier urges caution over proposed palantir military ai deal",
+   "key": [
+    "lithuanian"
+   ],
+   "ts": "2026-12-14T13:52:43.706240+00:00"
+  },
+  {
+   "title": "dan ives on palantir's ai leadership and growing enterprise demand",
+   "key": [
+    "dan",
+    "ives"
+   ],
+   "ts": "2026-12-14T13:52:43.706240+00:00"
+  },
+  {
+   "title": "weekly recap: palantir signs about $300 million poland deal and reports 96% revenue growth",
+   "key": [
+    "poland",
+    "recap"
+   ],
+   "ts": "2026-12-14T13:52:43.706240+00:00"
+  },
+  {
+   "title": "palantir’s problem is celonis’ process",
+   "key": [
+    "celonis",
+    "process"
+   ],
+   "ts": "2026-12-14T13:52:43.706240+00:00"
+  },
+  {
+   "title": "will palantir be paying a dividend in 5 years?",
+   "key": [
+    "paying"
+   ],
+   "ts": "2026-12-14T13:52:43.706240+00:00"
+  },
+  {
+   "title": "the ai founding wave: google, meta, openai and palantir alumni peaked in 2024-25",
+   "key": [
+    "alumni",
+    "founding",
+    "google",
+    "meta",
+    "openai",
+    "peaked"
+   ],
+   "ts": "2026-12-14T13:52:43.706240+00:00"
   }
  ],
- "last_run": "2026-12-13T13:12:16.080958+00:00"
+ "last_run": "2026-12-14T13:52:43.706240+00:00"
 }
