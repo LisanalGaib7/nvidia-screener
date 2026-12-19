@@ -32,7 +32,7 @@ TRANSLATIONS = {
     "tooltip_near_high":    {"KOR": "52주 고가 대비 (고가에 가까운 순)", "ENG": "vs 52W High (closest first)"},
     # 섹션 헤더
     "group_new":            {"KOR": "2026 신규 투자",                "ENG": "2026 New Investments"},
-    "group_hold":           {"KOR": "기존 보유  ·  Q1 2026",         "ENG": "Current Holdings  ·  Q1 2026"},
+    "group_hold":           {"KOR": "기존 보유",                     "ENG": "Current Holdings"},  # 분기는 LAST_13F_QUARTER로 붙임
     "group_partner":        {"KOR": "전략 파트너십",                  "ENG": "Strategic Partnership"},
     "group_exited":         {"KOR": "청산 완료",                     "ENG": "Exited"},
     # 테이블 컬럼
@@ -101,7 +101,7 @@ TRANSLATIONS = {
     "perf_ytd_start":       {"KOR": "YTD 시작",                     "ENG": "YTD Start"},
     "perf_yaxis":           {"KOR": "정규화 주가 (100=YTD시작)",      "ENG": "Normalized Price (100=YTD Start)"},
     # 섹터 탭
-    "ptd_fmv_note":         {"KOR": "투자 금액 비공개 · 6/30 기준 지분 가치", "ENG": "Amount invested not disclosed · stake value as of 6/30"},
+    "ptd_fmv_note":         {"KOR": "투자 금액 비공개 · 9/30 기준 지분 가치", "ENG": "Amount invested not disclosed · stake value as of 9/30"},
     "basis_toggle_label":   {"KOR": "기준",                          "ENG": "Basis"},
     "basis_committed":      {"KOR": "투자 금액",                      "ENG": "Invested"},
     "basis_fmv":            {"KOR": "보유 가치",                      "ENG": "Stake Value"},
@@ -957,7 +957,7 @@ st.markdown("""
 
 # ══════════════════════════════════════════════════════════════════════════════
 # 데이터 — 출처: SEC 13F, NVIDIA 공식 보도자료, Bloomberg/CNBC 교차검증
-# 마지막 검증일: 2026-10-25 (Q2 2026 13F 원문과 13F 8종목 주식 수 전량 대조, Iambic 424B4 원문)
+# 마지막 검증일: 2026-12-20 (Q3 2026 13F 원문과 13F 8종목 주식 수 전량 대조)
 # ══════════════════════════════════════════════════════════════════════════════
 
 # ── 2026년 신규 투자 (검증 완료) ─────────────────────────────────────────────
@@ -1030,7 +1030,7 @@ NEW_2026 = [
         "sector": "광학 트랜시버",
         "invest_year": 2026,
         "invest_amt_m": 2000.0,
-        "fmv_m": 3072.2,  # SEC 13F Q2 2026 원문(acc. 0001045810-26-000065), 6/30 기준 평가액
+        "fmv_m": 2241.5,  # SEC 13F Q3 2026 원문(acc. 0001045810-26-000084), 9/30 기준 평가액
         "invest_date": "2026-03-02",
         "badge": "new",
         "alert_date": "2026-03-02",
@@ -1080,17 +1080,17 @@ NEW_2026 = [
         "sector": "AI 신약개발",
         "invest_year": 2026,
         "invest_amt_m": None,  # NVentures 실제 투자금 $10.4M은 보도치, SEC 원문엔 원가 없음 — 아래는 13F 평가액
-        "fmv_m": 14.1,  # SEC 13F Q2 2026 원문, 6/30 기준 평가액
+        "fmv_m": 12.5,  # SEC 13F Q3 2026 원문, 9/30 기준 평가액
         "invest_date": "2026-05-15",
         "badge": "new",
         "alert_date": "2026-05-15",
-        "alert_desc": "지분 가치 $14.1M",
-        "alert_desc_eng": "Stake value $14.1M",
-        "nvidia_thesis": "단백질 구조를 생성형 AI로 설계하는 AI 신약개발 바이오텍. NVentures(엔비디아 벤처투자) 참여, 833,325주(6/30 기준 $14.1M)",
-        "nvidia_thesis_eng": "An AI drug-discovery biotech designing novel proteins with generative AI. NVentures (NVIDIA's venture arm) participation, 833,325 shares ($14.1M as of 6/30)",
-        "note": "833,325주 · 6/30 기준 $14.1M | NVentures 투자 금액은 비공개 | 2026.02 나스닥 상장(GENB)",
-        "note_eng": "833,325 shares · $14.1M as of 6/30 | NVentures investment amount not disclosed | 2026.02 Nasdaq listing (GENB)",
-        "source": "SEC 13F-HR 원문(acc. 0001045810-26-000065, 2026.08.14), Barchart·Dealroom 교차확인",
+        "alert_desc": "지분 가치 $12.5M",
+        "alert_desc_eng": "Stake value $12.5M",
+        "nvidia_thesis": "단백질 구조를 생성형 AI로 설계하는 AI 신약개발 바이오텍. NVentures(엔비디아 벤처투자) 참여, 833,325주(9/30 기준 $12.5M)",
+        "nvidia_thesis_eng": "An AI drug-discovery biotech designing novel proteins with generative AI. NVentures (NVIDIA's venture arm) participation, 833,325 shares ($12.5M as of 9/30)",
+        "note": "833,325주 · 9/30 기준 $12.5M | NVentures 투자 금액은 비공개 | 2026.02 나스닥 상장(GENB)",
+        "note_eng": "833,325 shares · $12.5M as of 9/30 | NVentures investment amount not disclosed | 2026.02 Nasdaq listing (GENB)",
+        "source": "SEC 13F-HR 원문(Q3 2026, acc. 0001045810-26-000084, 2026.11.16), Barchart·Dealroom 교차확인",
     },
     {
         "ticker": "SPCX",
@@ -1098,17 +1098,17 @@ NEW_2026 = [
         "sector": "우주·위성",
         "invest_year": 2026,
         "invest_amt_m": None,  # xAI 시리즈E 참여 원금 비공개 — 아래는 13F 평가액
-        "fmv_m": 20975.6,  # SEC 13F Q2 2026 원문, 6/30 기준 평가액
+        "fmv_m": 19683.1,  # SEC 13F Q3 2026 원문, 9/30 기준 평가액
         "invest_date": "2026-08-14",
         "badge": "new",
         "alert_date": "2026-08-14",
-        "alert_desc": "지분 가치 $21.0B, xAI 투자분 전환",
-        "alert_desc_eng": "Stake value $21.0B, converted from xAI",
-        "nvidia_thesis": "2026.01 xAI 시리즈E($20B, 참여금액 비공개) 투자 → 2026.02 SpaceX·xAI 합병으로 지분이 SpaceX Class A주 1억 2,276만주로 전환. 엔비디아 2번째로 큰 보유 종목(6/30 기준 $21.0B)",
-        "nvidia_thesis_eng": "Invested in xAI's $20B Series E (2026.01, NVIDIA's exact amount undisclosed) → converted to 122.76M SpaceX Class A shares via the Feb 2026 SpaceX-xAI merger. NVIDIA's 2nd-largest holding ($21.0B at 6/30)",
-        "note": "$21.0B 지분 (xAI 투자분 전환) | 122,764,805주 · 6/30 기준 | 10-Q·13F 동시 공시 (2026.08.14) | xAI 투자 원금 비공개",
-        "note_eng": "$21.0B stake (converted from xAI position) | 122,764,805 shares · as of 6/30 | Disclosed via 10-Q + 13F (2026.08.14) | Original xAI investment amount undisclosed",
-        "source": "SEC 13F-HR 원문(acc. 0001045810-26-000065, 2026.08.14), Bloomberg·CNBC·Fortune 교차확인",
+        "alert_desc": "지분 가치 $19.7B, xAI 투자분 전환",
+        "alert_desc_eng": "Stake value $19.7B, converted from xAI",
+        "nvidia_thesis": "2026.01 xAI 시리즈E($20B, 참여금액 비공개) 투자 → 2026.02 SpaceX·xAI 합병으로 지분이 SpaceX Class A주 1억 2,276만주로 전환, 2026 Q3에 1억 3,047만주로 늘림(+6.3%). 9/30 기준 엔비디아 최대 보유 종목($19.7B)",
+        "nvidia_thesis_eng": "Invested in xAI's $20B Series E (2026.01, NVIDIA's exact amount undisclosed) → converted to 122.76M SpaceX Class A shares via the Feb 2026 SpaceX-xAI merger, raised to 130.47M shares in Q3 2026 (+6.3%). NVIDIA's largest holding at 9/30 ($19.7B)",
+        "note": "$19.7B 지분 (xAI 투자분 전환) | 130,472,925주 · 9/30 기준 (Q3 +6.3%) | 첫 공시 10-Q·13F (2026.08.14) | xAI 투자 원금 비공개",
+        "note_eng": "$19.7B stake (converted from xAI position) | 130,472,925 shares · as of 9/30 (Q3 +6.3%) | First disclosed via 10-Q + 13F (2026.08.14) | Original xAI investment amount undisclosed",
+        "source": "SEC 13F-HR 원문(acc. 0001045810-26-000065, 2026.08.14 · Q3 acc. 0001045810-26-000084, 2026.11.16), Bloomberg·CNBC·Fortune 교차확인",
     },
     {
         "ticker": "IAM",
@@ -1159,15 +1159,15 @@ CURRENT_HOLDINGS = [
         "sector": "반도체/파운드리",
         "invest_year": 2025,
         "invest_amt_m": 5000.0,
-        "fmv_m": 29989.3,  # SEC 13F Q2 2026 원문, 6/30 기준 평가액
+        "fmv_m": 19366.9,  # SEC 13F Q3 2026 원문, 9/30 기준 평가액
         "invest_date": "2025-12-29",
         "badge": "core",
         "alert_date": "2025-12-29",
-        "nvidia_thesis": "AI 인프라·PC 칩 공동 개발. x86 CPU+NVIDIA GPU 칩렛 통합 제품을 개발하며, $5B 직접 지분투자(4%), 214.7M주 @$23.28",
-        "nvidia_thesis_eng": "AI infrastructure & PC chip co-development. Integrating x86 CPU + NVIDIA GPU chiplets, with a $5B direct equity investment (4%), 214.7M shares @$23.28",
-        "note": "$5B 지분투자 (2025.09 계약 → 2025.12.29 완료) | 4% 지분 | AI 데이터센터 및 PC 칩 공동개발",
-        "note_eng": "$5B equity investment (2025.09 signed → 2025.12.29 closed) | 4% stake | AI datacenter & PC chip co-development",
-        "source": "CNBC, NVIDIA Newsroom (2025.12.29)",
+        "nvidia_thesis": "AI 인프라·PC 칩 공동 개발. x86 CPU+NVIDIA GPU 칩렛 통합 제품을 개발하며, $5B 직접 지분투자(매입 당시 4%, 214.7M주 @$23.28), 2026 Q3에 25% 매도해 161.1M주",
+        "nvidia_thesis_eng": "AI infrastructure & PC chip co-development. Integrating x86 CPU + NVIDIA GPU chiplets, with a $5B direct equity investment (4% at purchase, 214.7M shares @$23.28), trimmed 25% in Q3 2026 to 161.1M shares",
+        "note": "$5B 지분투자 (2025.09 계약 → 2025.12.29 완료) | 매입 당시 4% 지분 | 2026 Q3 25% 매도 → 161.1M주 | AI 데이터센터 및 PC 칩 공동개발",
+        "note_eng": "$5B equity investment (2025.09 signed → 2025.12.29 closed) | 4% stake at purchase | Trimmed 25% in Q3 2026 → 161.1M shares | AI datacenter & PC chip co-development",
+        "source": "CNBC, NVIDIA Newsroom (2025.12.29) · SEC 13F Q3 2026 원문(2026.11.16)",
     },
     {
         "ticker": "SNPS",
@@ -1175,14 +1175,14 @@ CURRENT_HOLDINGS = [
         "sector": "EDA/칩 설계",
         "invest_year": 2025,
         "invest_amt_m": 2000.0,
-        "fmv_m": 2150.8,  # SEC 13F Q2 2026 원문, 6/30 기준 평가액
+        "fmv_m": 1893.8,  # SEC 13F Q3 2026 원문, 9/30 기준 평가액
         "invest_date": "2025-12-01",
         "badge": "core",
         "alert_date": "2025-12-01",
         "nvidia_thesis": "EDA와 에이전틱 AI 엔지니어링으로 칩 설계 자동화·클라우드 가속. $2B 사모 발행 @$414.79/주",
         "nvidia_thesis_eng": "EDA + Agentic AI engineering for chip design automation & cloud acceleration. $2B private placement @$414.79/share",
-        "note": "$2B 사모 투자 (2025.12.01) | 칩 설계 AI 자동화 파트너십",
-        "note_eng": "$2B private investment (2025.12.01) | Chip design AI automation partnership",
+        "note": "$2B 사모 투자 (2025.12.01) | 2026 Q3 9.7% 매도 → 435만주 | 칩 설계 AI 자동화 파트너십",
+        "note_eng": "$2B private investment (2025.12.01) | Trimmed 9.7% in Q3 2026 → 4.35M shares | Chip design AI automation partnership",
         "source": "NVIDIA Newsroom, CNBC (2025.12.01)",
     },
     {
@@ -1191,14 +1191,14 @@ CURRENT_HOLDINGS = [
         "sector": "통신 인프라",
         "invest_year": 2025,
         "invest_amt_m": 1000.0,
-        "fmv_m": 2209.7,  # SEC 13F Q2 2026 원문, 6/30 기준 평가액
+        "fmv_m": 738.8,  # SEC 13F Q3 2026 원문, 9/30 기준 평가액
         "invest_date": "2025-10-28",
         "badge": "core",
         "alert_date": "2025-10-28",
-        "nvidia_thesis": "5G/6G AI 네트워크. Nokia RAN에 NVIDIA GPU를 통합해 AI 기반 이동통신 인프라를 개발. $1B, 2.9% 지분 @$6.01/주",
-        "nvidia_thesis_eng": "5G/6G AI network. Integrates NVIDIA GPUs into Nokia RAN for AI-driven mobile telecom infrastructure. $1B, 2.9% stake @$6.01/share",
-        "note": "$1B 투자 (2025.10.28) | 2.9% 지분 | 5G RAN AI 통합 파트너십",
-        "note_eng": "$1B investment (2025.10.28) | 2.9% stake | 5G RAN AI integration partnership",
+        "nvidia_thesis": "5G/6G AI 네트워크. Nokia RAN에 NVIDIA GPU를 통합해 AI 기반 이동통신 인프라를 개발. $1B, 매입 당시 2.9% 지분 @$6.01/주, 2026 Q3에 56% 매도",
+        "nvidia_thesis_eng": "5G/6G AI network. Integrates NVIDIA GPUs into Nokia RAN for AI-driven mobile telecom infrastructure. $1B, 2.9% stake at purchase @$6.01/share, 56% sold in Q3 2026",
+        "note": "$1B 투자 (2025.10.28) | 매입 당시 2.9% 지분 | 2026 Q3 56% 매도 → 72.9M주 | 5G RAN AI 통합 파트너십",
+        "note_eng": "$1B investment (2025.10.28) | 2.9% stake at purchase | 56% sold in Q3 2026 → 72.9M shares | 5G RAN AI integration partnership",
         "source": "Bloomberg, CNBC (2025.10.28)",
     },
     {
@@ -1207,17 +1207,17 @@ CURRENT_HOLDINGS = [
         "sector": "클라우드 GPU",
         "invest_year": 2025,
         "invest_amt_m": None,  # 2026.01 $2B는 공개됐지만 2025.03 IPO 참여 금액이 미공개 — 부분합을 약정액으로 쓰면 과소표시라 13F 평가액 사용
-        "fmv_m": 4699.6,  # SEC 13F Q2 2026 원문, 6/30 기준 평가액
+        "fmv_m": 4113.2,  # SEC 13F Q3 2026 원문, 9/30 기준 평가액
         "invest_date": "2025-03-28",
         "badge": "core",
         "alert_date": "2026-05-15",
-        "alert_desc": "지분 가치 $4.70B",
-        "alert_desc_eng": "Stake value $4.70B",
-        "nvidia_thesis": "NVIDIA GPU 특화 하이퍼스케일러, H100/B200 최대 보유 AI 클라우드. 47.2M주(Q1 대비 +95% 증가, 이후 변동 없음), 6/30 기준 $4.70B",
-        "nvidia_thesis_eng": "NVIDIA GPU-specialized hyperscaler, the largest H100/B200 AI cloud. 47.2M shares (+95% vs Q1, unchanged since), $4.70B as of 6/30",
-        "note": "47.2M주 · 6/30 기준 $4.70B | $2B 보통주 @$87.20 (2026.01.26) + 2025.03 IPO 참여(금액 비공개) | NVIDIA 전략적 주주·최대 고객",
-        "note_eng": "47.2M shares · $4.70B as of 6/30 | $2B common @$87.20 (2026.01.26) + 2025.03 IPO participation (amount not disclosed) | NVIDIA strategic shareholder & top customer",
-        "source": "SEC 13F-HR 원문(acc. 0001045810-26-000065, 2026.08.14) · CoreWeave 8-K 보도자료(2026.01.26) · CoreWeave IPO Filing (2025.03)",
+        "alert_desc": "지분 가치 $4.11B",
+        "alert_desc_eng": "Stake value $4.11B",
+        "nvidia_thesis": "NVIDIA GPU 특화 하이퍼스케일러, H100/B200 최대 보유 AI 클라우드. 47.2M주(Q1 대비 +95% 증가, 이후 변동 없음), 9/30 기준 $4.11B",
+        "nvidia_thesis_eng": "NVIDIA GPU-specialized hyperscaler, the largest H100/B200 AI cloud. 47.2M shares (+95% vs Q1, unchanged since), $4.11B as of 9/30",
+        "note": "47.2M주 · 9/30 기준 $4.11B | $2B 보통주 @$87.20 (2026.01.26) + 2025.03 IPO 참여(금액 비공개) | NVIDIA 전략적 주주·최대 고객",
+        "note_eng": "47.2M shares · $4.11B as of 9/30 | $2B common @$87.20 (2026.01.26) + 2025.03 IPO participation (amount not disclosed) | NVIDIA strategic shareholder & top customer",
+        "source": "SEC 13F-HR 원문(Q3 2026, acc. 0001045810-26-000084, 2026.11.16) · CoreWeave 8-K 보도자료(2026.01.26) · CoreWeave IPO Filing (2025.03)",
     },
     {
         "ticker": "NBIS",
@@ -1225,7 +1225,7 @@ CURRENT_HOLDINGS = [
         "sector": "클라우드 GPU",
         "invest_year": 2024,
         "invest_amt_m": 2100.0,
-        "fmv_m": 328.8,  # SEC 13F Q2 2026 원문 — 보통주 1,190,476주만. 워런트 포함 9.3% 지분은 13F 미반영이라 실제보다 작게 보임
+        "fmv_m": 280.8,  # SEC 13F Q3 2026 원문 — 보통주 1,190,476주만. 워런트 포함 9.3% 지분은 13F 미반영이라 실제보다 작게 보임
         "invest_date": "2026-03-11",
         "badge": "core",
         "alert_date": "2026-03-11",
@@ -1274,7 +1274,7 @@ PARTNERSHIPS = [
 # ── 현재 13F 보유 (메트릭 카운트 + 툴팁 단일 소스) ────────────────────────────
 # 분기 업데이트 시 이 목록만 수정하면 "N개 종목" 카운트와 13F 툴팁이 자동 반영됨.
 # 주의: 워런트/우선주(IREN·GLW·MRVL·LITE)는 13F 미포함이라 제외.
-# is_new는 "가장 최근 13F(현재 Q2 2026, 2026-08-14 공시)에서 신규 편입"만 True.
+# is_new는 "가장 최근 13F(현재 Q3 2026, 2026-11-16 공시, 신규 편입 없음)에서 신규 편입"만 True.
 # 분기 갱신 시: 이전 is_new=True 종목들을 False로 내리고, 이번에 새로 잡힌 종목만 True로.
 THIRTEEN_F = [
     {"ticker": "INTC", "name": "Intel",              "is_new": False},
@@ -1284,7 +1284,7 @@ THIRTEEN_F = [
     {"ticker": "NOK",  "name": "Nokia",              "is_new": False},
     {"ticker": "NBIS", "name": "Nebius Group",       "is_new": False},
     {"ticker": "GENB", "name": "Generate Bio",       "is_new": False},
-    {"ticker": "SPCX", "name": "SpaceX",             "is_new": True},
+    {"ticker": "SPCX", "name": "SpaceX",             "is_new": False},
 ]
 
 # ── 청산 완료 (과거 13F 보유 후 매도) ────────────────────────────────────────
@@ -1328,18 +1328,18 @@ THESIS_KO = {
     ),
     "INTC": (
         "엔비디아 GPU와 인텔 CPU를 한 칩에 합친 제품을 함께 만드는 회사",
-        "인텔 x86 CPU와 엔비디아 GPU를 '칩렛'으로 묶어 AI 데이터센터·PC용 통합 칩을 개발합니다. 엔비디아가 직접 지분 4%를 사들인 몇 안 되는 사례입니다.",
-        "$5B 직접 지분투자 (2.1억주, 주당 $23.28) · 지분 4%",
+        "인텔 x86 CPU와 엔비디아 GPU를 '칩렛'으로 묶어 AI 데이터센터·PC용 통합 칩을 개발합니다. 엔비디아가 직접 지분 4%를 사들인 몇 안 되는 사례인데, 2026년 3분기에 그중 25%를 팔았습니다.",
+        "$5B 직접 지분투자 (2.1억주, 주당 $23.28) · 매입 당시 지분 4% · 2026 Q3 25% 매도, 1.6억주 보유",
     ),
     "SNPS": (
         "반도체 설계를 자동화하는 소프트웨어(EDA)를 만드는 회사",
         "칩 설계 과정을 AI로 자동화하고 클라우드로 가속합니다. 엔비디아 칩을 더 빠르게 설계하는 데 핵심입니다.",
-        "$2B 사모 발행 (주당 $414.79)",
+        "$2B 사모 발행 (주당 $414.79) · 2026 Q3 9.7% 매도, 435만주 보유",
     ),
     "NOK": (
         "엔비디아 GPU를 통신 기지국에 넣어 AI 이동통신망을 만드는 회사",
         "노키아 5G/6G 기지국(RAN)에 엔비디아 GPU를 통합해, AI가 돌아가는 차세대 통신 인프라를 개발합니다.",
-        "$1B 투자 (주당 $6.01) · 지분 2.9%",
+        "$1B 투자 (주당 $6.01) · 매입 당시 지분 2.9% · 2026 Q3 56% 매도, 7,286만주 보유",
     ),
     "CRWV": (
         "엔비디아 최신 GPU를 가장 많이 보유한 AI 전용 클라우드 회사",
@@ -1374,7 +1374,7 @@ THESIS_KO = {
     "GENB": (
         "생성형 AI로 새 단백질 구조를 설계하는 AI 신약개발 바이오텍",
         "엔비디아 벤처투자 조직 NVentures가 초기 단계에 베팅했습니다. 2026년 2월 나스닥에 상장했고, 천식·항암 등 여러 파이프라인을 임상 진행 중입니다.",
-        # 13F 원 주수 833,325 · 6/30 평가액 $14.1M · NVentures 투자 원금 비공개
+        # 13F 원 주수 833,325 · 9/30 평가액 $12.5M · NVentures 투자 원금 비공개
         "83만주 보유 · 2026.02 나스닥 상장",
     ),
     "IAM": (
@@ -1391,9 +1391,9 @@ THESIS_KO = {
     ),
     "SPCX": (
         "일론 머스크의 우주 기업. 엔비디아 xAI 투자가 지분 전환으로 이어진 케이스",
-        "2026년 1월 엔비디아가 참여한 xAI 시리즈E($20B) 투자가, 2월 SpaceX의 xAI 인수합병으로 SpaceX Class A 주식으로 전환됐습니다. 6월 나스닥 상장 이후 엔비디아 2번째로 큰 보유 종목이 됐습니다.",
-        # 13F 원 주수 122,764,805 · 6/30 평가액 $20.98B · 10-Q·13F 동시 공시 2026.08.14 · xAI 투자 원금 비공개
-        "1.2억주 보유 (xAI 투자분 전환)",
+        "2026년 1월 엔비디아가 참여한 xAI 시리즈E($20B) 투자가, 2월 SpaceX의 xAI 인수합병으로 SpaceX Class A 주식으로 전환됐습니다. 6월 나스닥 상장 뒤 3분기에 지분을 6.3% 늘려, 9/30 기준 엔비디아 최대 보유 종목이 됐습니다.",
+        # 13F 원 주수 130,472,925(Q3, Q2는 122,764,805) · 9/30 평가액 $19.68B · 첫 공시 10-Q·13F 2026.08.14 · xAI 투자 원금 비공개
+        "1.3억주 보유 (xAI 투자분 전환) · 2026 Q3 6.3% 추가 매수",
     ),
 }
 
@@ -1426,23 +1426,23 @@ THESIS_EN = {
     ),
     "INTC": (
         "Co-develops products that fuse NVIDIA GPUs with Intel CPUs on a single chip",
-        "Pairs Intel x86 CPUs with NVIDIA GPUs as 'chiplets' for integrated AI data-center & PC chips. One of the rare cases where NVIDIA took a direct 4% stake.",
-        "$5B direct equity stake (4%, 214.7M shares @$23.28)",
+        "Pairs Intel x86 CPUs with NVIDIA GPUs as 'chiplets' for integrated AI data-center & PC chips. One of the rare cases where NVIDIA took a direct 4% stake; it sold a quarter of it in Q3 2026.",
+        "$5B direct equity stake (4% at purchase, 214.7M shares @$23.28) · trimmed 25% in Q3 2026, 161.1M shares held",
     ),
     "SNPS": (
         "Makes the software (EDA) that automates chip design",
         "Automates chip design with AI and accelerates it on the cloud, key to designing NVIDIA's own chips faster.",
-        "$2B private placement (@$414.79/share)",
+        "$2B private placement (@$414.79/share) · trimmed 9.7% in Q3 2026, 4.35M shares held",
     ),
     "NOK": (
         "Puts NVIDIA GPUs into telecom base stations to build AI mobile networks",
         "Integrates NVIDIA GPUs into Nokia's 5G/6G base stations (RAN) to develop AI-driven next-gen telecom infrastructure.",
-        "$1B investment · 2.9% stake (@$6.01/share)",
+        "$1B investment · 2.9% stake at purchase (@$6.01/share) · 56% sold in Q3 2026, 72.9M shares held",
     ),
     "CRWV": (
         "The AI-dedicated cloud holding the most of NVIDIA's latest GPUs",
         "An AI cloud running NVIDIA H100·B200 at massive scale, and NVIDIA's strategic shareholder and top customer.",
-        "47.2M shares · $4.70B as of 6/30 · $2B follow-on in 2026.01 (@$87.20) · joined 2025.03 IPO",
+        "47.2M shares · $4.11B as of 9/30 · $2B follow-on in 2026.01 (@$87.20) · joined 2025.03 IPO",
     ),
     "NBIS": (
         "A full-stack AI cloud deploying NVIDIA systems at scale",
@@ -1472,7 +1472,7 @@ THESIS_EN = {
     "GENB": (
         "An AI drug-discovery biotech designing novel proteins with generative AI",
         "NVIDIA's venture arm NVentures backed it at an early stage. Listed on Nasdaq in February 2026, with multiple pipelines (asthma, oncology) in clinical trials.",
-        "833,325 shares · $14.1M as of 6/30 · NVentures investment amount not disclosed · 2026.02 Nasdaq listing",
+        "833,325 shares · $12.5M as of 9/30 · NVentures investment amount not disclosed · 2026.02 Nasdaq listing",
     ),
     "IAM": (
         "A biotech designing cancer drug candidates with AI",
@@ -1486,8 +1486,8 @@ THESIS_EN = {
     ),
     "SPCX": (
         "Elon Musk's space company. NVIDIA's xAI bet that converted into an equity stake",
-        "NVIDIA's January 2026 participation in xAI's $20B Series E converted into SpaceX Class A shares when SpaceX acquired xAI in February. Since SpaceX's June Nasdaq listing, it's become NVIDIA's 2nd-largest holding.",
-        "Disclosed via 10-Q + 13F (2026.08.14) · 122,764,805 shares · $20.98B (as of 6/30) · original xAI investment amount undisclosed",
+        "NVIDIA's January 2026 participation in xAI's $20B Series E converted into SpaceX Class A shares when SpaceX acquired xAI in February. After SpaceX's June Nasdaq listing NVIDIA added 6.3% in Q3, making it NVIDIA's largest holding at 9/30.",
+        "First disclosed via 10-Q + 13F (2026.08.14) · 130,472,925 shares · $19.68B (as of 9/30) · original xAI investment amount undisclosed",
     ),
 }
 
@@ -1496,6 +1496,12 @@ THESIS_EN = {
 # IPO·SC 13G 등 13F가 아닌 이벤트는 quarter를 아예 생략 — filed(사건 발생일)만 표시.
 # 두 종류를 섞어서 quarter를 채우면 "Q2인데 8월?" 식으로 독자가 오독함(2026-08-17 확인).
 FILINGS_HISTORY = [
+    # 2026 Q3 13F (2026-11-16 접수, acc. 0001045810-26-000084). SEC EDGAR 원문 information_table.xml
+    # 직접 대조 — 신규·청산 없음, 아래 4종목 외 COHR·CRWV·GENB·NBIS는 주식 수 동일. value_m은 9/30 평가액.
+    {"ticker":"SPCX", "company":"SpaceX",            "quarter":"Q3 2026","filed":"2026-11-16","change":"122.8M → 130.5M주 (+6.3%)", "change_eng":"122.8M → 130.5M shares (+6.3%)", "change_type":"increase","value_m":19683.1},
+    {"ticker":"INTC", "company":"Intel",             "quarter":"Q3 2026","filed":"2026-11-16","change":"214.8M → 161.1M주 (−25%)", "change_eng":"214.8M → 161.1M shares (−25%)", "change_type":"decrease","value_m":19366.9},
+    {"ticker":"SNPS", "company":"Synopsys",          "quarter":"Q3 2026","filed":"2026-11-16","change":"4.82M → 4.35M주 (−9.7%)", "change_eng":"4.82M → 4.35M shares (−9.7%)", "change_type":"decrease","value_m":1893.8},
+    {"ticker":"NOK",  "company":"Nokia",             "quarter":"Q3 2026","filed":"2026-11-16","change":"166.4M → 72.9M주 (−56%)", "change_eng":"166.4M → 72.9M shares (−56%)", "change_type":"decrease","value_m":738.8},
     # Iambic 나스닥 상장(2026-10-15) — 13F 대상 아님(상장 전 사모 투자). 424B4 관계자 거래 표 원문:
     # 시리즈 B 1,536,034주 $20.0M + B-4 291,658주 $5.0M, 주식 병합 반영.
     # Meta 보통주 공모(424B5, 2026.10.26) — 13F 반영은 Q4분(2027.02). NVIDIA 몫 $3B는 NVIDIA 보도자료 기준.
@@ -3201,7 +3207,7 @@ with _tab_body:
 
         groups = [
             (t("group_new"),    [c for c in all_display if c.get("invest_year")==2026],            True),
-            (t("group_hold"),   [c for c in all_display if c["badge"] not in ["partner","exited"] and c.get("invest_year")!=2026], True),
+            (f'{t("group_hold")}  ·  {LAST_13F_QUARTER}', [c for c in all_display if c["badge"] not in ["partner","exited"] and c.get("invest_year")!=2026], True),
             (t("group_partner"), [c for c in all_display if c["badge"] == "partner"],               True),
             (t("group_exited"),  [c for c in all_display if c["badge"] == "exited"],                False),
         ]
