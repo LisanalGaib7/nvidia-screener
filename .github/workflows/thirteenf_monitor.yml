@@ -1,0 +1,66 @@
+name: 🚨 NVIDIA 13F 공시 감지
+
+on:
+  schedule:
+    # 10:20, 22:20 KST. 정각은 뉴스 모니터 상태 푸시, :30은 한화 공시와 겹쳐 피했다.
+    # 13F는 분기에 한 번이라 몇 시간 늦어도 괜찮다 — 로컬 n8n이 PC 꺼짐으로 3.5주 놓친 게 문제였다.
+    - cron: '20 1,13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: thirteenf
+  cancel-in-progress: false
+
+jobs:
+  monitor-13f:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          # 앞 회차가 막 올린 발송 이력을 읽으려고 지금 브랜치 끝을 받는다.
+          ref: ${{ github.ref_name }}
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: SEC 13F 확인
+        id: check
+        run: python scripts/check_13f.py
+
+      - name: Telegram 알림 (새 공시 또는 재알림)
+        if: steps.check.outputs.found == 'true'
+        env:
+          BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          MSG=$(cat 13f_alert.txt)
+          # 실패를 숨기지 않는다 — 실패하면 이력 커밋이 건너뛰어져 다음 회차가 다시 보낸다.
+          curl -sS --fail-with-body -X POST "https://api.telegram.org/bot${BOT_TOKEN}/sendMessage" \
+            -d "chat_id=${CHAT_ID}" \
+            --data-urlencode "text=${MSG}" \
+            -d "disable_web_page_preview=true"
+
+      - name: 발송 이력 커밋 (변경 시에만)
+        if: steps.check.outputs.state_changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/thirteenf_state.json
+          git diff --staged --quiet && exit 0
+          git commit -m "chore: 13f alert state [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          exit 1
