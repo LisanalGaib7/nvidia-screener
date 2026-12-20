@@ -37,6 +37,7 @@ LANES = [
     ("pltr_news_monitor.yml", "🔵 PLTR 뉴스", "news"),
     ("hanwha_news_monitor.yml", "🟠 한화 뉴스", "news"),
     ("hanwha_dart_monitor.yml", "🟠 한화 공시", "dart"),
+    ("thirteenf_monitor.yml", "🚨 NVIDIA 13F", "dart"),   # 같은 모양: 실행 간격과 발송 수만 본다
     ("macro_monitor.yml", "📉 매크로", "macro"),
     ("market_snapshot.yml", "📈 시세 스냅샷", "snapshot"),
     ("market_check.yml", "📊 데이터 점검", "check"),
