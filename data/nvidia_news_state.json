@@ -1,50 +1,6 @@
 {
  "sent": [
   {
-   "title": "mediatek's august revenue hits record nt$64.1 billion as nvidia investment effect pushes shares past nt$4,700",
-   "key": [
-    "august",
-    "effect",
-    "hits",
-    "mediatek",
-    "past",
-    "pushes",
-    "record",
-    "revenue"
-   ],
-   "ts": "2026-09-11T12:26:32.291463+00:00"
-  },
-  {
-   "title": "nvidia-backed zankore indonesia secures us$3.1 billion loan",
-   "key": [
-    "indonesia",
-    "zankore"
-   ],
-   "ts": "2026-09-11T12:26:32.291463+00:00"
-  },
-  {
-   "title": "anthropic negotiates nvidia investment ahead of potential $100 billion ipo",
-   "key": [
-    "ahead",
-    "anthropic",
-    "ipo",
-    "negotiates",
-    "potential"
-   ],
-   "ts": "2026-09-12T02:10:55.903220+00:00"
-  },
-  {
-   "title": "nvidia to invest billions in hugging face amid openai hack",
-   "key": [
-    "billions",
-    "face",
-    "hack",
-    "hugging",
-    "openai"
-   ],
-   "ts": "2026-09-12T02:10:55.903220+00:00"
-  },
-  {
    "title": "exclusive-nvidia plans to invest up to $10 bi",
    "key": [
     "exclusive-nvidia"
@@ -3243,7 +3199,49 @@
     "shuts"
    ],
    "ts": "2026-12-21T03:10:05.534297+00:00"
+  },
+  {
+   "title": "us senator warren urges doj scrutiny of nvidia's $13 billion hugging face acquisition",
+   "key": [
+    "doj",
+    "hugging",
+    "senator",
+    "warren"
+   ],
+   "ts": "2026-12-22T04:53:05.795139+00:00"
+  },
+  {
+   "title": "nvidia backs israeli plans to double jewish population near gaza",
+   "key": [
+    "gaza",
+    "israeli",
+    "jewish"
+   ],
+   "ts": "2026-12-22T04:53:05.795139+00:00"
+  },
+  {
+   "title": "nvidia acquires 14.04% stake in l&t's ai infrastructure subsidiary",
+   "key": [
+    "l&t"
+   ],
+   "ts": "2026-12-22T04:53:05.795139+00:00"
+  },
+  {
+   "title": "‘trying to restrict research confuses us’: nvidia weighs in amid backlash over anthropic’s claude curbs",
+   "key": [
+    "anthropic",
+    "claude"
+   ],
+   "ts": "2026-12-22T04:53:05.795139+00:00"
+  },
+  {
+   "title": "amid nvidia controversy, us senate backs sweeping ai chip export curbs on china",
+   "key": [
+    "china",
+    "senate"
+   ],
+   "ts": "2026-12-22T04:53:05.795139+00:00"
   }
  ],
- "last_run": "2026-12-21T03:10:05.534297+00:00"
+ "last_run": "2026-12-22T04:53:05.795139+00:00"
 }
