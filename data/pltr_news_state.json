@@ -1,67 +1,6 @@
 {
  "sent": [
   {
-   "title": "palantir’s defense chief sees chinese threat to taiwan over ai",
-   "key": [
-    "chinese",
-    "taiwan"
-   ],
-   "ts": "2026-10-29T05:36:18.692075+00:00"
-  },
-  {
-   "title": "pltw: palantir volatility may risk the performance of weekly swaps (bats:pltw)",
-   "key": [
-    "bats",
-    "pltw",
-    "swaps",
-    "volatility"
-   ],
-   "ts": "2026-10-29T05:36:18.692075+00:00"
-  },
-  {
-   "title": "anduril has 2,526 open jobs, 8x palantir’s, as it eyes $120b",
-   "key": [
-    "anduril"
-   ],
-   "ts": "2026-10-29T05:36:18.692075+00:00"
-  },
-  {
-   "title": "uk ministry of defence paid palantir £186m more than listed public contracts",
-   "key": [
-    "ministry"
-   ],
-   "ts": "2026-10-30T05:35:32.834264+00:00"
-  },
-  {
-   "title": "palantir pitches a model factory where clients own weights",
-   "key": [
-    "pitches",
-    "weights"
-   ],
-   "ts": "2026-10-30T05:35:32.834264+00:00"
-  },
-  {
-   "title": "surf air mobility signs five operatoros deals, expands palantir tie-up",
-   "key": [
-    "mobility",
-    "operatoros",
-    "surf"
-   ],
-   "ts": "2026-10-30T05:35:32.834264+00:00"
-  },
-  {
-   "title": "former palantir executives launch dream with $17m seed round to build ai world models for construction",
-   "key": [
-    "formerpalantirexecutiveslaunch"
-   ],
-   "ts": "2026-10-30T05:35:32.834264+00:00"
-  },
-  {
-   "title": "ex-palantir execs launch dream with $17m from a16z to build ai world models for construction",
-   "key": [],
-   "ts": "2026-10-30T05:35:32.834264+00:00"
-  },
-  {
    "title": "former palantir leaders raise $17 million for dream construction ai startup",
    "key": [
     "formerpalantirleadersraise"
@@ -3304,7 +3243,83 @@
     "colombia"
    ],
    "ts": "2026-12-21T05:19:25.021055+00:00"
+  },
+  {
+   "title": "circle joins palantir and quicknode as first stablecoin design partner",
+   "key": [
+    "circle",
+    "quicknode"
+   ],
+   "ts": "2026-12-22T06:33:50.941038+00:00"
+  },
+  {
+   "title": "weekly recap: zeta authorizes $400 million buyback and expands palantir partnership to tealium",
+   "key": [
+    "recap",
+    "tealium",
+    "zeta"
+   ],
+   "ts": "2026-12-22T06:33:50.941038+00:00"
+  },
+  {
+   "title": "palantir created to gain 'unfair leverage' over 'significant part of islam', co-founder says",
+   "key": [
+    "islam"
+   ],
+   "ts": "2026-12-22T06:33:50.941038+00:00"
+  },
+  {
+   "title": "peter thiel: portrait of the man behind paypal and palantir",
+   "key": [
+    "paypal",
+    "peter",
+    "portrait",
+    "thiel"
+   ],
+   "ts": "2026-12-22T06:33:50.941038+00:00"
+  },
+  {
+   "title": "search for a successor mission to unifil in lebanon + nato commander calls for a european equivalent to palantir",
+   "key": [
+    "european",
+    "lebanon",
+    "nato",
+    "search",
+    "unifil"
+   ],
+   "ts": "2026-12-22T06:33:50.941038+00:00"
+  },
+  {
+   "title": "palantir’s top posted salary is for lawyers: up to $240,000",
+   "key": [
+    "lawyers",
+    "posted",
+    "salary"
+   ],
+   "ts": "2026-12-22T06:33:50.941038+00:00"
+  },
+  {
+   "title": "marquis who's who recognizes sasha spivak, the architect behind palantir's unconventional go-to-market and communications strategy",
+   "key": [
+    "architect",
+    "communications",
+    "go-to-market",
+    "marquis",
+    "recognizes",
+    "sasha",
+    "spivak",
+    "unconventional"
+   ],
+   "ts": "2026-12-22T06:33:50.941038+00:00"
+  },
+  {
+   "title": "predictive policing. centrelink client data shared via palantir",
+   "key": [
+    "centrelink",
+    "predictive"
+   ],
+   "ts": "2026-12-22T06:33:50.941038+00:00"
   }
  ],
- "last_run": "2026-12-21T05:19:25.021055+00:00"
+ "last_run": "2026-12-22T06:33:50.941038+00:00"
 }
