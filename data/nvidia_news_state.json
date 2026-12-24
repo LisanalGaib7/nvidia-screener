@@ -1,76 +1,6 @@
 {
  "sent": [
   {
-   "title": "nvidia’s 13f reveals spacex leapt to no. 2 in its $99 billion bet on ai",
-   "key": [
-    "bet",
-    "leapt",
-    "no",
-    "spacex"
-   ],
-   "ts": "2026-09-16T02:24:30.597130+00:00"
-  },
-  {
-   "title": "at dreamforce, nvidia ceo backs trump’s hands-off approach to ai regulation",
-   "key": [
-    "dreamforce",
-    "trump"
-   ],
-   "ts": "2026-09-16T02:24:30.597130+00:00"
-  },
-  {
-   "title": "the fastest-growing ai stock looks like a brilliant buy (it's also a nvidia investment)",
-   "key": [
-    "also",
-    "brilliant",
-    "fastest-growing",
-    "like",
-    "looks"
-   ],
-   "ts": "2026-09-16T02:24:30.597130+00:00"
-  },
-  {
-   "title": "nvidia’s anthropic investment: securing ai demand amid rising competition",
-   "key": [
-    "anthropic",
-    "competition",
-    "demand",
-    "rising",
-    "securing"
-   ],
-   "ts": "2026-09-16T02:24:30.597130+00:00"
-  },
-  {
-   "title": "nvidia's $12.9 billion historic largest acquisition nears finalization",
-   "key": [
-    "acquisition",
-    "finalization",
-    "historic",
-    "nears"
-   ],
-   "ts": "2026-09-16T02:24:30.597130+00:00"
-  },
-  {
-   "title": "nebius revenue surges 454% as nvidia-backed neocloud rivals reshape ai infrastructure",
-   "key": [
-    "infrastructure",
-    "nebius",
-    "neocloud",
-    "reshape",
-    "revenue",
-    "rivals",
-    "surges"
-   ],
-   "ts": "2026-09-16T02:24:30.597130+00:00"
-  },
-  {
-   "title": "nvidia-backed chip designer pushes deeper into flagship phones",
-   "key": [
-    "nvidiabackedchipdesigner"
-   ],
-   "ts": "2026-09-16T02:24:30.597130+00:00"
-  },
-  {
    "title": "trending industry today: intel leads gains in nvidia portfolio stocks",
    "key": [
     "gains",
@@ -3234,7 +3164,59 @@
     "usandeu"
    ],
    "ts": "2026-12-23T04:02:41.205755+00:00"
+  },
+  {
+   "title": "nvidia invested $70 billion in 2026. what happens to the ai boom if it stops writing checks?",
+   "key": [
+    "nvidiainvested70billion"
+   ],
+   "ts": "2026-12-24T04:09:28.061087+00:00"
+  },
+  {
+   "title": "nvidia invests $70 billion in ai firms this year, emerging as an \"ai central bank\"",
+   "key": [
+    "nvidiainvests70billion"
+   ],
+   "ts": "2026-12-24T04:09:28.061087+00:00"
+  },
+  {
+   "title": "nvidia invests $70b in 2026 across 148 rounds",
+   "key": [
+    "nvidiainvests70bin"
+   ],
+   "ts": "2026-12-24T04:09:28.061087+00:00"
+  },
+  {
+   "title": "nvidia invests at least $70b in 2026 across 148 funding rounds",
+   "key": [],
+   "ts": "2026-12-24T04:09:28.061087+00:00"
+  },
+  {
+   "title": "trump warns of 'trade war, and worse' in 2am text after nvidia falls 4.6% and house backs chip curbs 331-0",
+   "key": [
+    "house",
+    "text",
+    "worse"
+   ],
+   "ts": "2026-12-24T04:09:28.061087+00:00"
+  },
+  {
+   "title": "nvidia invests a staggering $70 billion in 2024: a bold bet on the global ai industry’s future growth",
+   "key": [
+    "bold",
+    "staggering"
+   ],
+   "ts": "2026-12-24T04:09:28.061087+00:00"
+  },
+  {
+   "title": "nvidia-backed lumentum books supply beijing can hold back",
+   "key": [
+    "beijing",
+    "books",
+    "lumentum"
+   ],
+   "ts": "2026-12-24T04:09:28.061087+00:00"
   }
  ],
- "last_run": "2026-12-23T04:02:41.205755+00:00"
+ "last_run": "2026-12-24T04:09:28.061087+00:00"
 }
