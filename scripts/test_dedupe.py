@@ -133,8 +133,42 @@ def main():
     fail += pltr_cases()
     fail += rss_date_cases()
     fail += in_run_sim_cases()
+    fail += lane_option_cases()
     print(f"\n실패 {fail}건")
     sys.exit(1 if fail else 0)
+
+
+def lane_option_cases():
+    """title_ttl_days·source_require·idf_corpus — 켠 레인에만 적용되는 옵션."""
+    import dataclasses
+    from news_monitor import _idf_table, _title_sim
+    fail = 0
+    title = "Nvidia to invest $2 billion in Acme Robotics"
+    # _replay의 '지금'은 2026-10-21 — 40일 전에 보낸 같은 제목
+    old = {"sent": [{"title": title.lower(), "key": ["acme"], "ts": "2026-09-11T05:00:00+00:00"}],
+           "last_run": "2026-10-20T05:00:00+00:00"}
+    for days, want in ((0, True), (90, False)):
+        shown, _ = _replay(dataclasses.replace(NV, title_ttl_days=days), [(title, "Reuters")], old)
+        ok = (title in shown) == want
+        fail += not ok
+        print(f"{'OK  ' if ok else 'FAIL'} 제목TTL {days}일 → {'발송' if title in shown else '차단'}")
+    for need, src, want in (({}, "Filler News", True),
+                            ({"filler": r"\bdatacenter\b"}, "Filler News", False),
+                            ({"filler": r"\brobotics\b"}, "Filler News", True),
+                            ({"filler": r"\bdatacenter\b"}, "Reuters", True)):
+        shown, _ = _replay(dataclasses.replace(NV, source_require=need), [(title, src)])
+        ok = (title in shown) == want
+        fail += not ok
+        print(f"{'OK  ' if ok else 'FAIL'} 매체조건 {need} [{src}] → {'통과' if title in shown else '제외'}")
+    # 한 사건이 수집분을 채우면 고유어 가중치가 떨어진다 — 고정 말뭉치를 더하면 회복된다
+    a, b = "한빛은행 남해 바다숲 조성", "한빛은행, 남해에 바다숲 만든다"
+    pool = [a, b, "한빛은행 남해 바다숲 3호", "남해 바다숲 조성한 한빛은행"]
+    few = _title_sim(a, b, _idf_table(pool))
+    many = _title_sim(a, b, _idf_table(pool + SIM_CORPUS))
+    ok = many > few
+    fail += not ok
+    print(f"{'OK  ' if ok else 'FAIL'} 고정 말뭉치 유사도 {few:.2f} → {many:.2f}")
+    return fail
 
 
 def rss_date_cases():
