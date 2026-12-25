@@ -116,6 +116,9 @@ class MonitorConfig:
     # 출처 단위 제외. 제목이 아니라 매체로 거른다 — 영상 플랫폼처럼 형식 자체가
     # 알림 링크에 안 맞는 곳은 제목 키워드로 잡을 성질이 아니다. 소문자 부분일치.
     exclude_sources: list = field(default_factory=list)
+    # 매체별 추가 조건. {매체명 일부(소문자): 제목이 맞아야 할 정규식}. 기사량이 많은
+    # 매체 하나가 섹션을 채울 때, 통째로 빼지 않고 핵심 주제만 남긴다. 비우면 끈다.
+    source_require: dict = field(default_factory=dict)
     # POSITIVE 인접 문구를 못 맞추는 문장형 제목 구제용.
     # {"subjects": [...], "terms": [...], "window": n}. 비우면 검사 생략.
     proximity: dict = None
@@ -133,12 +136,20 @@ class MonitorConfig:
     # 실측에서 한 사건이 4건. 값은 레인별 실측으로 정한다(같은 사건 쌍과 다른
     # 사건 쌍의 분포가 겹치므로 '다른 사건을 하나도 안 묶는' 쪽으로).
     title_sim: float = 0.0
+    # 제목 유사도의 희귀도(IDF) 계산에 더할 고정 제목 모음. 비우면 그날 수집분만 쓴다
+    # (기존 동작). 수집분이 수십 건인 레인은 한 사건이 몰린 날 그 사건의 고유어가
+    # '흔한 말'이 돼서 정작 같은 사건을 못 묶는다 — 실측: 한 사건이 5일간 10번 발송.
+    idf_corpus: list = field(default_factory=list)
     # False면 title_sim을 같은 회차 안 묶기에만 쓴다. 영문 정형 제목은 다른 사건끼리도
     # 유사도가 높아서(NVIDIA Blog "New Investments in France / the UK" 0.505) 날짜를
     # 넘겨 쓰면 다음 날의 새 사건을 막는다. 끄면 같은 매체끼리는 유사도로 묶지 않고
     # (회차 안 같은 매체 쌍 6건이 전부 별건이었다 — 10-11~20 실측), 유사도로만 묶여
     # 빠진 기사 제목은 이력에 남겨 다음 회차의 같은 제목 재수집을 막는다.
     title_sim_cross_run: bool = True
+    # 완전히 같은 제목을 다시 안 보내는 기간(일). 0이면 TITLE_TTL_DAYS. 오래된 페이지를
+    # Google이 새 날짜로 다시 올려 30일을 넘겨 재발송된 일이 있다(35일, 52일 간격).
+    # 실제 기간은 KEEP_ENTRIES(이력 건수)에도 묶인다.
+    title_ttl_days: int = 0
     # 중복제거 키에서 뺄 이름. 여러 사건에 반복 등장하는 허브 기업(대형 구매자 등)은
     # 한 단어만 겹쳐도 서로 다른 사건을 잇는다 — 실측: 'google' 하나로 다른 기업과의
     # 계약 기사 10여 건이 9/16 별건 기사에 묶여 사건째 사라졌다. 소문자.
@@ -287,7 +298,8 @@ def _window_hours(state, now):
     return min(hours, WINDOW_MAX_HOURS)
 
 
-def _sent_match(m, state, now, drop=frozenset(), sim=None, single=None):
+def _sent_match(m, state, now, drop=frozenset(), sim=None, single=None,
+                title_ttl=TITLE_TTL_DAYS):
     """보낸 적 있나. 있으면 (저장 항목, 공유 토큰) — 없으면 None.
 
     엔티티가 겹치면 같은 사건의 다른 기사로 본다. 엔티티 차단은 TTL을 둔다 —
@@ -304,7 +316,7 @@ def _sent_match(m, state, now, drop=frozenset(), sim=None, single=None):
         except Exception:
             continue
         age = (now - ts).days
-        if age <= TITLE_TTL_DAYS and e.get("title") == title:
+        if age <= title_ttl and e.get("title") == title:
             return e, {"(같은 제목)"}
         if age <= ENTITY_TTL_DAYS:
             shared = m["dkey"] & (set(e.get("key") or []) - drop)
@@ -809,7 +821,7 @@ def run_monitor(cfg):
     sim = single = None
     if cfg.title_sim or cfg.cross_run_sim:
         idf = _idf_table([_strip_source(it["title"], it.get("source", ""))[0]
-                          for it in items])
+                          for it in items] + list(cfg.idf_corpus))
     if cfg.title_sim:
         sim = lambda a, b: _title_sim(a, b, idf) >= cfg.title_sim  # noqa: E731
     if cfg.cross_run_sim:
@@ -855,6 +867,11 @@ def run_monitor(cfg):
             if any(x in sl for x in cfg.exclude_sources):
                 print(f"  (제외 매체 {source}) {headline}")
                 continue
+        need = None if auth else next(
+            (p for x, p in cfg.source_require.items() if x in source.lower()), None)
+        if need and not re.search(need, headline, re.I):
+            print(f"  (매체 조건 미달 {source}) {headline}")
+            continue
         if not auth and headline.strip().lower() in twins:
             print(f"  (제외 매체 재게재 {source}) {headline}")
             continue
@@ -903,7 +920,8 @@ def run_monitor(cfg):
     pool = [re.sub(r"[^0-9a-z가-힣]", "", it["title"].lower()) for it in items]
     fresh = []
     for m in deduped:
-        hit = _sent_match(m, state, now, drop, None if in_run_only else sim, single)
+        hit = _sent_match(m, state, now, drop, None if in_run_only else sim, single,
+                          cfg.title_ttl_days or TITLE_TTL_DAYS)
         if hit is None:
             fresh.append(m)
             continue
