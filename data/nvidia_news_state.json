@@ -1,39 +1,6 @@
 {
  "sent": [
   {
-   "title": "trending industry today: intel leads gains in nvidia portfolio stocks",
-   "key": [
-    "gains",
-    "industry",
-    "intel",
-    "stocks",
-    "today",
-    "trending"
-   ],
-   "ts": "2026-09-17T02:28:43.291069+00:00"
-  },
-  {
-   "title": "ai will not wipe out humanity, nvidia-backed tech ceo declares",
-   "key": [
-    "aiwillnotwipe"
-   ],
-   "ts": "2026-09-17T02:28:43.291069+00:00"
-  },
-  {
-   "title": "nvidia backs brookfield's $10b ai infrastructure fund with $2b pledge",
-   "key": [
-    "brookfield"
-   ],
-   "ts": "2026-09-18T02:14:13.281099+00:00"
-  },
-  {
-   "title": "$nvidia portfolio (list20882.us)$",
-   "key": [
-    "list20882.us"
-   ],
-   "ts": "2026-09-18T02:14:13.281099+00:00"
-  },
-  {
    "title": "nvidia-backed coreweave plans $3 billion debt offering amid ai infrastructure boom",
    "key": [
     "coreweave"
@@ -3216,7 +3183,35 @@
     "lumentum"
    ],
    "ts": "2026-12-24T04:09:28.061087+00:00"
+  },
+  {
+   "title": "nvidia, the \"ai central bank,\" invests at least krw 93 trillion this year",
+   "key": [
+    "nvidiatheaicentral"
+   ],
+   "ts": "2026-12-25T03:53:37.715986+00:00"
+  },
+  {
+   "title": "what is a 13f filing? who files, when it's due, how to read it",
+   "key": [
+    "read"
+   ],
+   "ts": "2026-12-25T03:53:37.715986+00:00"
+  },
+  {
+   "title": "nvidia is investing $70 billion in ai but will be more cautious in 2027",
+   "key": [
+    "nvidiaisinvesting70"
+   ],
+   "ts": "2026-12-25T03:53:37.715986+00:00"
+  },
+  {
+   "title": "lb investment bets $10.1 million on south korean ai chip startup backed by nvidia",
+   "key": [
+    "south"
+   ],
+   "ts": "2026-12-25T03:53:37.715986+00:00"
   }
  ],
- "last_run": "2026-12-24T04:09:28.061087+00:00"
+ "last_run": "2026-12-25T03:53:37.715986+00:00"
 }
