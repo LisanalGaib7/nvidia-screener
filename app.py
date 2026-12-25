@@ -17,7 +17,8 @@ st.set_page_config(
 )
 
 if "lang" not in st.session_state:
-    st.session_state.lang = "KOR"
+    # ?lang=en 으로 들어오면 영어로 시작(해외 공유용 링크). 그 밖에는 기존대로 한국어
+    st.session_state.lang = "ENG" if st.query_params.get("lang", "").lower().startswith("en") else "KOR"
 
 TRANSLATIONS = {
     # 메트릭
