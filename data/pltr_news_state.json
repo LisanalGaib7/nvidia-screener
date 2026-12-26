@@ -1,38 +1,6 @@
 {
  "sent": [
   {
-   "title": "palantir ceo warns of ai agent liabilities -- market talk",
-   "key": [
-    "liabilities"
-   ],
-   "ts": "2026-11-03T06:35:15.666008+00:00"
-  },
-  {
-   "title": "‘captain of the football team’: alex karp says palantir’s ai appeal is surging",
-   "key": [
-    "alex",
-    "appeal",
-    "captain",
-    "karp",
-    "surging"
-   ],
-   "ts": "2026-11-03T06:35:15.666008+00:00"
-  },
-  {
-   "title": "palantir ai adoption warning puts europe's deployment gap in focus",
-   "key": [
-    "europe"
-   ],
-   "ts": "2026-11-04T06:03:13.820457+00:00"
-  },
-  {
-   "title": "palantir’s revenue nearly doubled as contract growth slowed",
-   "key": [
-    "palantirsrevenuenearly"
-   ],
-   "ts": "2026-11-04T06:03:13.820457+00:00"
-  },
-  {
    "title": "palantir grew 96%. its new deals are getting shorter",
    "key": [
     "getting"
@@ -3331,7 +3299,38 @@
     "west"
    ],
    "ts": "2026-12-25T05:46:18.874562+00:00"
+  },
+  {
+   "title": "palantir partners with thinking machines on custom ai, wall st engine reports",
+   "key": [
+    "engine",
+    "machines",
+    "thinking"
+   ],
+   "ts": "2026-12-26T05:40:15.037068+00:00"
+  },
+  {
+   "title": "palantir nhs police contracts controversy uk",
+   "key": [
+    "nhs"
+   ],
+   "ts": "2026-12-26T05:40:15.037068+00:00"
+  },
+  {
+   "title": "us rights group urges congress to probe palantir over co-founder's islam remarks",
+   "key": [
+    "congress",
+    "islam"
+   ],
+   "ts": "2026-12-26T05:40:15.037068+00:00"
+  },
+  {
+   "title": "palantir faces new challenges as its commercial ai business booms",
+   "key": [
+    "booms"
+   ],
+   "ts": "2026-12-26T05:40:15.037068+00:00"
   }
  ],
- "last_run": "2026-12-25T05:46:18.874562+00:00"
+ "last_run": "2026-12-26T05:40:15.037068+00:00"
 }
