@@ -1,35 +1,6 @@
 {
  "sent": [
   {
-   "title": "palantir grew 96%. its new deals are getting shorter",
-   "key": [
-    "getting"
-   ],
-   "ts": "2026-11-04T06:03:13.820457+00:00"
-  },
-  {
-   "title": "westpac to exit palantir partnership",
-   "key": [
-    "westpac"
-   ],
-   "ts": "2026-11-04T06:03:13.820457+00:00"
-  },
-  {
-   "title": "palantir executive says ukraine support is controversial in us",
-   "key": [
-    "ukraine"
-   ],
-   "ts": "2026-11-04T06:03:13.820457+00:00"
-  },
-  {
-   "title": "palantir technologies to benefit from sovereign ai growth, morgan stanley says",
-   "key": [
-    "morgan",
-    "stanley"
-   ],
-   "ts": "2026-11-04T06:03:13.820457+00:00"
-  },
-  {
    "title": "palantir’s ceo just called the old-school software sales model ‘dead’",
    "key": [
     "palantirsceojust"
@@ -3330,7 +3301,38 @@
     "booms"
    ],
    "ts": "2026-12-26T05:40:15.037068+00:00"
+  },
+  {
+   "title": "palantir's karp warns ai wealth is a ticking time bomb for the u.s",
+   "key": [
+    "karp",
+    "ticking"
+   ],
+   "ts": "2026-12-27T05:30:04.575387+00:00"
+  },
+  {
+   "title": "thiel gains 44.7% on palantir purchase under trading plan",
+   "key": [
+    "thiel"
+   ],
+   "ts": "2026-12-27T05:30:04.575387+00:00"
+  },
+  {
+   "title": "palantir co-founder supports investment in monkey breeding for medical research",
+   "key": [
+    "breeding",
+    "monkey"
+   ],
+   "ts": "2026-12-27T05:30:04.575387+00:00"
+  },
+  {
+   "title": "palantir: 1 in 5 open jobs is forward deployed; openai, 5%",
+   "key": [
+    "deployed",
+    "openai"
+   ],
+   "ts": "2026-12-27T05:30:04.575387+00:00"
   }
  ],
- "last_run": "2026-12-26T05:40:15.037068+00:00"
+ "last_run": "2026-12-27T05:30:04.575387+00:00"
 }
