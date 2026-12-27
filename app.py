@@ -1054,8 +1054,8 @@ NEW_2026 = [
         "alert_desc_eng": "$1B share placement (₩1.34T)",
         "nvidia_thesis": "세종 GAK 데이터센터에 엔비디아 GPU 배치, 2028년까지 200MW AI 인프라 구축. 제3자배정 유상증자 참여로 지분 약 4.1% 확보",
         "nvidia_thesis_eng": "NVIDIA GPUs deployed at Naver's Sejong GAK data center, scaling to 200MW AI infrastructure by 2028. NVIDIA takes a ~4.1% stake via third-party share placement",
-        "note": "1조 3,412억원($1B) 유상증자 (2026.07.27) | 6,558,435주 @204,500원 | 납입 완료(11/6)·상장 11/27 예정",
-        "note_eng": "₩1.341T ($1B) share placement (2026.07.27) | 6,558,435 shares @₩204,500 | Paid 11/6, listing 11/27 (pending)",
+        "note": "1조 3,412억원($1B) 유상증자 (2026.07.27) | 6,558,435주 @204,500원 | 납입(11/6)·상장(11/27) 완료",
+        "note_eng": "₩1.341T ($1B) share placement (2026.07.27) | 6,558,435 shares @₩204,500 | Paid 11/6, listed 11/27",
         "source": "Naver 주요사항보고서(유상증자결정) 2026.07.27 및 [기재정정] 10.30(납입·상장일)·11.03(납입 환율로 주식 수 확정), 발행결과 11.06(납입 완료), DART 원문. 지분율은 공시 주식 수로 계산(6,558,435 / 158,684,979 = 4.13%)",
     },
     {
@@ -1370,7 +1370,7 @@ THESIS_KO = {
     "035420.KS": (
         "세종시에 엔비디아 GPU로 AI 데이터센터를 함께 짓는 한국 인터넷 기업",
         "네이버 세종 GAK 데이터센터에 엔비디아 Vera Rubin·Blackwell 칩을 배치해, 2028년까지 200MW 규모 AI 인프라를 단계적으로 구축합니다. 엔비디아는 제3자배정 유상증자에 참여해 지분 약 4.1%를 확보합니다.",
-        "1조 3,412억원 제3자배정 유상증자 (656만주, 주당 204,500원) · 지분 약 4.1% · 납입 완료(11/6), 상장 11/27 예정",
+        "1조 3,412억원 제3자배정 유상증자 (656만주, 주당 204,500원) · 지분 약 4.1% · 납입(11/6)·상장(11/27) 완료",
     ),
     "GENB": (
         "생성형 AI로 새 단백질 구조를 설계하는 AI 신약개발 바이오텍",
@@ -1468,7 +1468,7 @@ THESIS_EN = {
     "035420.KS": (
         "A Korean internet company co-building an NVIDIA-powered AI data center in Sejong",
         "NVIDIA GPUs (Vera Rubin, Blackwell) go into Naver's GAK data center in Sejong, scaling to 200MW of AI infrastructure by 2028. NVIDIA takes a ~4.1% stake via a third-party share placement.",
-        "₩1.341T ($1B) third-party placement · 6,558,435 shares @₩204,500 · ~4.1% stake · paid 11/6, listing 11/27 (pending)",
+        "₩1.341T ($1B) third-party placement · 6,558,435 shares @₩204,500 · ~4.1% stake · paid 11/6, listed 11/27",
     ),
     "GENB": (
         "An AI drug-discovery biotech designing novel proteins with generative AI",
@@ -1515,7 +1515,7 @@ FILINGS_HISTORY = [
     # information_table.xml 직접 대조 완료 — SpaceX 신규 편입 외 기존 7종목 주식수 전량 동일.
     {"ticker":"SPCX", "company":"SpaceX",            "quarter":"Q2 2026","filed":"2026-08-14","change":"122,764,805주 (xAI 투자분, SpaceX·xAI 합병으로 전환)", "change_eng":"122,764,805 shares (converted from xAI stake via SpaceX-xAI merger)", "change_type":"new","value_m":20975.6},
     # Naver 공시(주요사항보고서·유상증자결정, 2026-07-27) — 13F 대상 아님(한국 상장, 직접 신주 인수).
-    # 2026-11-03 [기재정정]으로 주식 수 6,558,435주·1조 3,412억원 확정, 납입 11/6·상장 11/27(DART API 원문). 11-06 발행결과 공시로 납입 완료 확인.
+    # 2026-11-03 [기재정정]으로 주식 수 6,558,435주·1조 3,412억원 확정, 납입 11/6·상장 11/27(DART API 원문). 11-06 발행결과 공시로 납입 완료 확인. 2026-12-27 KRX 상장주식수 158,687,629주로 신주 반영(상장) 확인.
     {"ticker":"035420.KS", "company":"Naver",        "filed":"2026-07-27","change":"제3자배정 유상증자 참여 · 약 4.1% 지분", "change_eng":"Third-party share placement · ~4.1% stake", "change_type":"new","value_m":1000.0},
     # SC 13G (2026-07-20, NVIDIA Corp 제출) — 13F 분기 공시 아님, 신규 매수 아니고 기존 워런트
     # 재분류(60일 내 행사가능 규정)로 지분율만 8.3%→9.3% 갱신. SEC EDGAR 원문 확인(acc 0001045810-26-000062).
