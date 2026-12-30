@@ -1,18 +1,6 @@
 {
  "sent": [
   {
-   "title": "nvidia-backed n-scale seeks u.s. stock market listing after $1 billion investment : 금융 : jkn",
-   "key": [
-    "jkn",
-    "listing",
-    "market",
-    "n-scale",
-    "seeks",
-    "u.s"
-   ],
-   "ts": "2026-09-20T02:25:47.558018+00:00"
-  },
-  {
    "title": "prediction: this nvidia-backed artificial intelligence (ai) stock could 10x by 2033",
    "key": [
     "artificial",
@@ -3206,7 +3194,14 @@
     "vyoma.ai"
    ],
    "ts": "2026-12-29T05:18:18.311189+00:00"
+  },
+  {
+   "title": "nvidia’s biggest startup bets since 2023, from ai labs to robots",
+   "key": [
+    "nvidiasbiggeststartup"
+   ],
+   "ts": "2026-12-30T04:11:19.386156+00:00"
   }
  ],
- "last_run": "2026-12-29T05:18:18.311189+00:00"
+ "last_run": "2026-12-30T04:11:19.386156+00:00"
 }
