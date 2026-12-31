@@ -1,28 +1,6 @@
 {
  "sent": [
   {
-   "title": "prediction: this nvidia-backed artificial intelligence (ai) stock could 10x by 2033",
-   "key": [
-    "artificial",
-    "intelligence",
-    "prediction"
-   ],
-   "ts": "2026-09-20T02:25:47.558018+00:00"
-  },
-  {
-   "title": "nvidia to acquire hugging face for approximately $12.7 billion in strategic pivot after earlier investment rejection",
-   "key": [
-    "acquire",
-    "approximately",
-    "earlier",
-    "face",
-    "hugging",
-    "pivot",
-    "rejection"
-   ],
-   "ts": "2026-09-21T02:24:37.618926+00:00"
-  },
-  {
    "title": "nvidia ceo says ai investment is far from a bubble",
    "key": [
     "bubble",
@@ -3201,7 +3179,21 @@
     "nvidiasbiggeststartup"
    ],
    "ts": "2026-12-30T04:11:19.386156+00:00"
+  },
+  {
+   "title": "nvidia is acquiring hugging face for nearly $13 billion",
+   "key": [
+    "hugging"
+   ],
+   "ts": "2026-12-31T04:22:26.065766+00:00"
+  },
+  {
+   "title": "nvidia-backed reflection unveils first ai model to take on chinese open models",
+   "key": [
+    "reflection"
+   ],
+   "ts": "2026-12-31T04:22:26.065766+00:00"
   }
  ],
- "last_run": "2026-12-30T04:11:19.386156+00:00"
+ "last_run": "2026-12-31T04:22:26.065766+00:00"
 }
