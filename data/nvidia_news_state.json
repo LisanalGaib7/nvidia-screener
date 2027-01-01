@@ -1,70 +1,6 @@
 {
  "sent": [
   {
-   "title": "nvidia ceo says ai investment is far from a bubble",
-   "key": [
-    "bubble",
-    "far",
-    "says"
-   ],
-   "ts": "2026-09-21T02:24:37.618926+00:00"
-  },
-  {
-   "title": "nvidia backs trump on ai safety policy",
-   "key": [
-    "trump"
-   ],
-   "ts": "2026-09-21T02:24:37.618926+00:00"
-  },
-  {
-   "title": "coherent corp stock gains on nvidia-backed silicon photonics push",
-   "key": [
-    "coherent"
-   ],
-   "ts": "2026-09-21T02:24:37.618926+00:00"
-  },
-  {
-   "title": "mitsotakis goes behind the scenes at nvidia in california: investment talks in greece, meetings with top researchers at sequoia capital",
-   "key": [
-    "california",
-    "capital",
-    "greece",
-    "mitsotakis",
-    "sequoia"
-   ],
-   "ts": "2026-09-22T02:27:25.542836+00:00"
-  },
-  {
-   "title": "nvidia bets on the era of profits amid valuation and infrastructure concerns",
-   "key": [
-    "concerns",
-    "era",
-    "infrastructure",
-    "profits",
-    "valuation"
-   ],
-   "ts": "2026-09-22T02:27:25.542836+00:00"
-  },
-  {
-   "title": "wall street analysts think nvidia (nvda) is a good investment: is it?",
-   "key": [
-    "analysts",
-    "good",
-    "nvda",
-    "street",
-    "think",
-    "wall"
-   ],
-   "ts": "2026-09-22T02:27:25.542836+00:00"
-  },
-  {
-   "title": "nvidia backs einride expansion of autonomous electric trucks",
-   "key": [
-    "einride"
-   ],
-   "ts": "2026-09-22T02:27:25.542836+00:00"
-  },
-  {
    "title": "salesforce positions ai as interface, launches aiforce and nvidia-backed koa - chosunbiz",
    "key": [
     "aiforce",
@@ -3193,7 +3129,59 @@
     "reflection"
    ],
    "ts": "2026-12-31T04:22:26.065766+00:00"
+  },
+  {
+   "title": "nvidia reportedly to invest $6.8 billion to help samsung electro-mechanics build two ai packaging substrate plants",
+   "key": [
+    "electro-mechanics",
+    "samsung"
+   ],
+   "ts": "2027-01-01T04:40:17.287658+00:00"
+  },
+  {
+   "title": "lpl ranks apple 1st; september’s nvidia stake is down $3.3b",
+   "key": [
+    "apple",
+    "lpl",
+    "september"
+   ],
+   "ts": "2027-01-01T04:40:17.287658+00:00"
+  },
+  {
+   "title": "nvidia invests 45 million dollars in taiwan office expansion",
+   "key": [
+    "taiwan"
+   ],
+   "ts": "2027-01-01T04:40:17.287658+00:00"
+  },
+  {
+   "title": "nvidia plans $6.75b investment in south korean chip substrate plants in january",
+   "key": [
+    "january",
+    "south"
+   ],
+   "ts": "2027-01-01T04:40:17.287658+00:00"
+  },
+  {
+   "title": "nvidia-backed starcloud cleared to put 88,000 data centers in space",
+   "key": [
+    "cleared",
+    "starcloud"
+   ],
+   "ts": "2027-01-01T04:40:17.287658+00:00"
+  },
+  {
+   "title": "nvidia-backed startup wins fcc approval for orbital data centers",
+   "key": [
+    "fcc"
+   ],
+   "ts": "2027-01-01T04:40:17.287658+00:00"
+  },
+  {
+   "title": "nvidia-backed startup wins nod for 88,000 orbital data centers",
+   "key": [],
+   "ts": "2027-01-01T04:40:17.287658+00:00"
   }
  ],
- "last_run": "2026-12-31T04:22:26.065766+00:00"
+ "last_run": "2027-01-01T04:40:17.287658+00:00"
 }
